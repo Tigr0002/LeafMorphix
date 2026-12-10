@@ -1,0 +1,481 @@
+path,true,pred,confidence,correct
+data/real_test/Apple___Apple_scab/-iYRLBbdWMd_fRANMpLqw599X-uXsUiJn0xXhYz1Tax41IibQ5JLUaCH3VijzeZkaxOzzVZk7mx8iD3PvssihS64U9O31cb4ZniAhCgjMOwHyKasXkD1A6qH_uChsxshMM6Qcb3dpiQN2ku11pwT5lfMI1oY5rMT5BnfH659sK-aPZIuweV4B2dyu0YURMHC.jpg,0,2,0.8704981207847595,False
+data/real_test/Apple___Apple_scab/500_F_125294801_k0A2teQwKxZfTV1pcaerZFf9Th04F04q.jpg,0,0,0.9999231100082397,True
+data/real_test/Apple___Apple_scab/acfsca026527.jpg,0,2,0.8135378956794739,False
+data/real_test/Apple___Apple_scab/apple-scab-leaf-big.jpg,0,0,0.9999972581863403,True
+data/real_test/Apple___Apple_scab/apple-scab-venturia-inaequalis-early-leaf-infection-and-mycelium-bxbd23.jpg,0,3,0.8091521859169006,False
+data/real_test/Apple___Apple_scab/AppleScab.JPG.jpg,0,0,0.9951863884925842,True
+data/real_test/Apple___Apple_scab/AppleScab02.jpg,0,0,0.4315437376499176,True
+data/real_test/Apple___Apple_scab/applescableaf.jpg,0,0,0.9870928525924683,True
+data/real_test/Apple___Apple_scab/applescab_lf.jpg,0,0,0.9995013475418091,True
+data/real_test/Apple___Apple_scab/apples_apple-scab_02_zoom.jpg,0,0,0.9997419714927673,True
+data/real_test/Apple___Apple_scab/apples_apple-scab_03_zoom.jpg,0,0,0.8038068413734436,True
+data/real_test/Apple___Apple_scab/apple_scab.jpg,0,3,0.8465957045555115,False
+data/real_test/Apple___Apple_scab/apple_scab1.jpg,0,2,0.8095487952232361,False
+data/real_test/Apple___Apple_scab/d5igKFoNKHPIHWTEwt0d-zEFJ0CuxbpGNVaHRJMBEudPA01lntwRdXc4C_lPi50RaH239BR5FYfUrWzb5df9CJTxV3JsfsJaMP7GblGlsQXSAqi14eqCNRlxtI-epHNJvWAD5mG2mqZ7LLlaS3z0HIq8l1y8enWa9Z7UM3B1rze8Rcpy6qiRtv4ddwGCuggn.jpg,0,2,0.9999732971191406,False
+data/real_test/Apple___Apple_scab/disease-on-fruit-scab-on-apple-tree-j1r0jp.jpg,0,0,0.566996157169342,True
+data/real_test/Apple___Apple_scab/image0002.jpg,0,2,0.9999855756759644,False
+data/real_test/Apple___Apple_scab/inaequalis1a.jpg,0,3,0.9814531803131104,False
+data/real_test/Apple___Apple_scab/OqSwWjEyjh2uHIJ7jcOwdsPPhawb5d0TVBePU22AWpMFb-OjBD2rF9XNotOgcNabF2NEs4Eybx7nyIlqCOPrgR6XYd8HQe5tmHcazp0tXErX2F3PveCv6qGexdx68Ue_y8_L7poATiLoeED3gO0JCy5y0LZChzrFJ6_xaDy0O5TOWT-jvXPxA2f0ZewQF5CE.jpg,0,0,0.7301554679870605,True
+data/real_test/Apple___Apple_scab/s-l300.jpg,0,0,0.9999382495880127,True
+data/real_test/Apple___Apple_scab/scab-on-tall-spindle-apple-tree-d3phw6.jpg,0,0,0.9894165396690369,True
+data/real_test/Apple___Black_rot/17.jpg,1,1,0.9999997615814209,True
+data/real_test/Apple___Black_rot/18.jpg,1,1,0.9999761581420898,True
+data/real_test/Apple___Black_rot/25.jpg,1,1,0.9999936819076538,True
+data/real_test/Apple___Black_rot/28.jpg,1,1,0.9999834299087524,True
+data/real_test/Apple___Black_rot/29.jpg,1,1,0.9999980926513672,True
+data/real_test/Apple___Black_rot/3-Rust-induced-leaf-scorch-1emjjbl.jpg,1,1,0.6969124674797058,True
+data/real_test/Apple___Black_rot/30.jpg,1,1,0.9999667406082153,True
+data/real_test/Apple___Black_rot/35.jpg,1,1,0.682977020740509,True
+data/real_test/Apple___Black_rot/39.jpg,1,3,0.999969482421875,False
+data/real_test/Apple___Black_rot/4.jpg,1,1,0.9999898672103882,True
+data/real_test/Apple___Black_rot/40.jpg,1,1,0.999995231628418,True
+data/real_test/Apple___Black_rot/4014.jpg.jpeg,1,1,0.9995560050010681,True
+data/real_test/Apple___Black_rot/42.jpg,1,1,0.7905973792076111,True
+data/real_test/Apple___Black_rot/43.jpg,1,1,0.9999992847442627,True
+data/real_test/Apple___Black_rot/48.jpg,1,1,0.9999996423721313,True
+data/real_test/Apple___Black_rot/5.jpg,1,1,0.9999994039535522,True
+data/real_test/Apple___Black_rot/50.jpg,1,1,0.9584129452705383,True
+data/real_test/Apple___Black_rot/5092.jpg.jpeg,1,1,0.8179300427436829,True
+data/real_test/Apple___Black_rot/9.jpg,1,1,0.9998811483383179,True
+data/real_test/Apple___Black_rot/apple-tree-leaf-curl-apple-tree-leaf-curl-aphids-apple-tree-leaves-curling-too-much-water.jpg,1,0,0.8265945315361023,False
+data/real_test/Apple___Cedar_apple_rust/66dtdVqhaeCwSxrEK26l5Ztn37yLtSCnlm6yx6iHKb6XAV0ALYzPMTHBhH9ml-wigYu4i6KMyqqBvMPAC4u5MXuEuCwaOGzVA3fuYyFCt_a5j8HaZzyEaN7K7G2hs0N8ltw0vPkt6f97Wx0AXouJ_F2-unEHWuPi4rBO0YPiHDfmdYZ5xY_tqLIaX_Bt9cro.jpg,2,2,0.9910359382629395,True
+data/real_test/Apple___Cedar_apple_rust/aecia-on-apple-e1368285975597.jpeg.jpg,2,2,1.0,True
+data/real_test/Apple___Cedar_apple_rust/C11.11.jpg,2,2,0.9996193647384644,True
+data/real_test/Apple___Cedar_apple_rust/cd6bfd6bfbcac781bd496bf13845fb0f.jpg,2,2,0.9999940395355225,True
+data/real_test/Apple___Cedar_apple_rust/cedar-apple-rust.jpg,2,2,0.9992732405662537,True
+data/real_test/Apple___Cedar_apple_rust/cedar-apple-rust_fig-1.jpg,2,2,0.998349666595459,True
+data/real_test/Apple___Cedar_apple_rust/cedar_apple_rust_on_jonagold_2.jpg,2,2,0.9745451807975769,True
+data/real_test/Apple___Cedar_apple_rust/DIsease-Pest-Management.jpg,2,2,0.9999860525131226,True
+data/real_test/Apple___Cedar_apple_rust/Figure-1.-Typical-cedar-apple-rust-lesions-on-upper-surface-of-apple-leaf.jpg,2,2,0.9999998807907104,True
+data/real_test/Apple___Cedar_apple_rust/LIFH3.jpg,2,2,0.9384174346923828,True
+data/real_test/Apple___Cedar_apple_rust/P1020430.jpg,2,0,0.99996018409729,False
+data/real_test/Apple___Cedar_apple_rust/pix053.jpg,2,2,1.0,True
+data/real_test/Apple___Cedar_apple_rust/PLPATH-FRU-02-cedar-apple-rust-figure-1.jpg,2,2,0.9870059490203857,True
+data/real_test/Apple___Cedar_apple_rust/quince5_600px.jpg,2,2,0.9999936819076538,True
+data/real_test/Apple___Cedar_apple_rust/stock-photo-apple-leaf-damaged-by-apple-rust-mite-a-common-arthropod-in-european-apple-orchards-galls-698959369.jpg,2,2,0.9996352195739746,True
+data/real_test/Apple___Cedar_apple_rust/sw5fqfSyE4a3QswKLQ_sSnkhdkAZ6b5ZzgJJ6NTITdDr8g_oqHdPtwW_fR2Vre28aQ_KcgAz6VDPok1SVg6YP38m1h5nlvNcq6pPdBCNMDVOKidSDI7KF1vi16ni4-iWXttXX8Yz57Rju-2R1oLEjL_0ilwftX0ciD3whb8WiRlsz3Nsgo5jqdcTQ0i1SOPx.jpg,2,2,0.9999982118606567,True
+data/real_test/Apple___Cedar_apple_rust/Test_116.jpg,2,2,0.9992234706878662,True
+data/real_test/Apple___Cedar_apple_rust/Test_207.jpg,2,2,0.99970942735672,True
+data/real_test/Apple___Cedar_apple_rust/thumb-20130802_112143.jpg,2,2,0.9644882082939148,True
+data/real_test/Apple___Cedar_apple_rust/W-VV95g8hR8zjoz2oYK12M6FC9fkSl96TI9jj9AVDJeKs1VRQem5uI_U07P36P-4raO1j_o7lLMqBoAmJq9NSTVt6ahfq0hM1lb43R1O_eSErxB59soI5UjI-7q_LXG15ETrebK6x1CbDw-gV20rwdM2l5NNw_rbdG8pMFaYFSckgwUMXD7ogCC3x7Ziklyr.jpg,2,2,0.9649937748908997,True
+data/real_test/Apple___healthy/20130519yellowingappleleaves.jpg,3,3,0.7070090770721436,True
+data/real_test/Apple___healthy/apple-tree-branch-green-leaves-fresh-isolated-white-background-33032922.jpg,3,3,0.9999994039535522,True
+data/real_test/Apple___healthy/apples_silver-leaf_04_zoom.jpg,3,3,0.9962232112884521,True
+data/real_test/Apple___healthy/autumn-red-apple-leaves.jpg,3,3,0.899075984954834,True
+data/real_test/Apple___healthy/bright-red-crab-apple-fruit-malus-john-downie-on-the-tree-in-late-KH3WRX.jpg,3,3,0.9693925976753235,True
+data/real_test/Apple___healthy/Crab-Apple-%28Malus-Sylvestris%29-Leaf.jpg,3,3,0.9992803931236267,True
+data/real_test/Apple___healthy/CRABAPPLE_leaves.jpg,3,3,0.9970605969429016,True
+data/real_test/Apple___healthy/depositphotos_45748597-stock-photo-ripe-apple-with-leaf.jpg,3,3,0.9999994039535522,True
+data/real_test/Apple___healthy/depositphotos_56066889-stock-photo-apple-with-leaf.jpg,3,3,0.9999644756317139,True
+data/real_test/Apple___healthy/green-apple-fruits-leaf-25050127.jpg,3,3,0.9999994039535522,True
+data/real_test/Apple___healthy/green-apple-leaf-white-background-33503979.jpg,3,3,0.9999960660934448,True
+data/real_test/Apple___healthy/grow-an-apple-tree-from-seed-in-singapore-img5.jpg,3,1,0.854272186756134,False
+data/real_test/Apple___healthy/stock-photo-apple-leaves-isolated-on-the-white-background-729570907.jpg,3,3,0.9999997615814209,True
+data/real_test/Apple___healthy/stock-photo-apple-leaves-isolated-on-white-background-326520134.jpg,3,3,0.9999961853027344,True
+data/real_test/Apple___healthy/stock-photo-apple-leaves-set-isolated-on-white-271652246.jpg,3,3,0.9999986886978149,True
+data/real_test/Apple___healthy/stock-photo-fresh-apple-leaf-isolated-on-white-collection-407823346.jpg,3,3,0.9999979734420776,True
+data/real_test/Apple___healthy/stock-photo-green-apple-leaf-clipping-path-258728936.jpg,3,3,0.9999932050704956,True
+data/real_test/Apple___healthy/stock-photo-red-apple-with-leaf-124592107.jpg,3,3,0.9999998807907104,True
+data/real_test/Apple___healthy/stock-photo-sweet-apple-with-leaf-111143150.jpg,3,3,0.9999997615814209,True
+data/real_test/Apple___healthy/Test_3.jpg,3,3,0.9999963045120239,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/1192.jpg,4,4,0.9967498779296875,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/18largegls0732_copy-143B1EC97E96BA58322.jpg,4,6,0.9101703763008118,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/20250404_174506_enhanced.jpg,4,6,0.5726396441459656,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/22-broders-CR-Gray-leaf-spot-corn.jpg,4,4,0.9780058860778809,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/CGrayLeafSpot.jpg,4,4,0.9903321862220764,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/corn-gray-leaf-spot-f4.jpg,4,4,0.9663265347480774,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/Corn_Gray_Spot (25)_enhanced.jpg,4,4,0.9868502616882324,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/Corn_Gray_Spot (573)_aug3.jpg,4,4,0.8601077795028687,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/FJ_018_F16271-3.jpg,4,4,0.9898003935813904,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/g1902-3b.jpg,4,4,0.7718006372451782,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/GLS-pic-1-1-225x300.jpg,4,6,0.9995071887969971,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/Gray%20leaf%20spot-Adam%20Sisson%20%2856%29%20copy-400x267.jpg,4,6,0.9417631030082703,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/Gray_Spot_158.JPG,4,4,0.9192597270011902,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/Gray_Spot_185.JPG,4,4,0.945085883140564,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/grey_leaf_spot.jpg,4,4,0.9712575674057007,True
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/IMG_1359.JPG.jpg,4,6,0.9934984445571899,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/IMG_5251.jpg,4,6,0.8934805989265442,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/IMG_6802%2B%25282%2529.JPG.jpg,4,6,0.9828003644943237,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/Ontario-Field-Crop-Report_July_27_2017_f3-1024x681.jpg,4,6,0.9034987092018127,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/rsz0715grayleafspot.jpg,4,4,0.9915449619293213,True
+data/real_test/Corn_(maize)___Common_rust_/20250404_154543_aug3.jpg,5,5,0.9999761581420898,True
+data/real_test/Corn_(maize)___Common_rust_/20250404_154921_aug2.jpg,5,5,0.9987272620201111,True
+data/real_test/Corn_(maize)___Common_rust_/36687400253_a227c2ca28_b.jpg,5,5,0.996527373790741,True
+data/real_test/Corn_(maize)___Common_rust_/37310253326_7f32b316d1_b.jpg,5,5,0.9999898672103882,True
+data/real_test/Corn_(maize)___Common_rust_/37356969601_4208f8bb7f_b.jpg,5,5,0.9999328851699829,True
+data/real_test/Corn_(maize)___Common_rust_/commonrust2-1024x768.jpg,5,7,0.6098248362541199,False
+data/real_test/Corn_(maize)___Common_rust_/corn-diseases-fig-2-tar-spot.jpg,5,5,0.7572089433670044,True
+data/real_test/Corn_(maize)___Common_rust_/Corn-Rusts-wKBishop-story-622x467.jpg,5,5,0.9997228980064392,True
+data/real_test/Corn_(maize)___Common_rust_/Corn-southern-rust-advanced-F1b-8-7-15.jpg,5,5,1.0,True
+data/real_test/Corn_(maize)___Common_rust_/CornRustFS1.jpg,5,6,0.7153521180152893,False
+data/real_test/Corn_(maize)___Common_rust_/COURTESY_southernrust-greyleaf.jpg,5,6,0.49363645911216736,False
+data/real_test/Corn_(maize)___Common_rust_/disease2.jpg,5,5,0.9683220982551575,True
+data/real_test/Corn_(maize)___Common_rust_/Faske%20Southern%20rust%20of%20corn.jpg,5,6,0.9907987117767334,False
+data/real_test/Corn_(maize)___Common_rust_/Fig3_Common_rust.JPG.jpg,5,5,0.9367084503173828,True
+data/real_test/Corn_(maize)___Common_rust_/g14-1680-1.jpg,5,5,0.9999998807907104,True
+data/real_test/Corn_(maize)___Common_rust_/imgF.jpg,5,5,0.9994878768920898,True
+data/real_test/Corn_(maize)___Common_rust_/IMG_1376-300x300.jpg,5,6,0.5256031155586243,False
+data/real_test/Corn_(maize)___Common_rust_/IMG_5011-15vruqb.jpg,5,5,0.9999741315841675,True
+data/real_test/Corn_(maize)___Common_rust_/rust.jpg,5,5,0.9999990463256836,True
+data/real_test/Corn_(maize)___Common_rust_/swcdg4.jpg,5,6,0.9962789416313171,False
+data/real_test/Corn_(maize)___healthy/1713450833447.jpg,7,7,0.9999988079071045,True
+data/real_test/Corn_(maize)___healthy/1713452415646.jpg,7,7,0.9008130431175232,True
+data/real_test/Corn_(maize)___healthy/1713453870884.jpg,7,7,0.9999444484710693,True
+data/real_test/Corn_(maize)___healthy/G3914183.JPG,7,7,1.0,True
+data/real_test/Corn_(maize)___healthy/GOPR5399a.JPG,7,7,0.9999998807907104,True
+data/real_test/Corn_(maize)___healthy/GOPR5460.JPG,7,7,0.999957799911499,True
+data/real_test/Corn_(maize)___healthy/GOPR5477.JPG,7,7,0.9996849298477173,True
+data/real_test/Corn_(maize)___healthy/h27.jpg,7,7,0.9999997615814209,True
+data/real_test/Corn_(maize)___healthy/health.jpg,7,7,1.0,True
+data/real_test/Corn_(maize)___healthy/Health4.jpg,7,7,0.9999995231628418,True
+data/real_test/Corn_(maize)___healthy/Healthy_11.JPG,7,7,0.9999997615814209,True
+data/real_test/Corn_(maize)___healthy/Healthy_324.JPG,7,7,0.7103646397590637,True
+data/real_test/Corn_(maize)___healthy/Healthy_338.JPG,7,7,0.9999997615814209,True
+data/real_test/Corn_(maize)___healthy/Healthy_4.JPG,7,7,0.9999912977218628,True
+data/real_test/Corn_(maize)___healthy/Healthy_9.JPG,7,7,0.9999381303787231,True
+data/real_test/Corn_(maize)___healthy/IMG_20220822_121626_683.jpg,7,7,0.9999723434448242,True
+data/real_test/Corn_(maize)___healthy/IMG_20220822_122045_456.jpg,7,7,0.9999215602874756,True
+data/real_test/Corn_(maize)___healthy/IMG_20220822_122213_967.jpg,7,7,0.9999943971633911,True
+data/real_test/Corn_(maize)___healthy/IMG_20220822_122221_933.jpg,7,7,0.9999963045120239,True
+data/real_test/Corn_(maize)___healthy/IMG_2976.JPG,7,7,0.9983345866203308,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/05c.jpg,6,6,0.9999693632125854,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/0805Fig3400.jpg,6,6,0.9999493360519409,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/24154194959_fd4b42edde_b.jpg,6,6,0.9989425539970398,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Corn-Disease-NCLB-A-Nelson-6-18-2015-F1.jpg,6,6,0.9999978542327881,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Corn-gray-leaf-spot-8-14-15-F1.jpg,6,4,0.9712943434715271,False
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Corn-gray-leaf-spot-8-21.jpg,6,4,0.9393541216850281,False
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/corn-leaf-scald-9a.jpg,6,6,0.9995617270469666,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/corn-several-Holcus%20spot%20lesions-f4.jpg,6,4,0.868839681148529,False
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/corn_gray_leaf_spot.jpg,6,4,0.9964005947113037,False
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Fig%201b%20BLS%20backlit%20new%20copy.jpg,6,6,0.9995810389518738,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Figure-2-.jpg,6,6,0.9987702965736389,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Freckles-in-older-lesion1.jpg,6,6,0.7413195371627808,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/image393.jpg,6,6,0.9965401887893677,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/img_0099-2.jpg,6,6,0.9997569918632507,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/N.-Corn-Leaf-Blight-20lx3t9.jpg,6,6,0.9984837174415588,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/ncls-2016-a-shirley.jpg,6,6,0.9999973773956299,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Northern-Corn-Leaf-Blight-in-Sweet-Corn.jpg,6,6,0.9998809099197388,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Northern-corn-leaf-blight-NM-F2.jpg,6,6,0.9987394213676453,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/northern_corn_leaf_blight_university_of_delaware-600x400.jpg,6,6,0.9999862909317017,True
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Southern-Corn-Leaf-Blight-USDA.ashx_w=770.jpg,6,6,0.9999978542327881,True
+data/real_test/Grape___Black_rot/8-21-Anthracnose-shotholing-ANNEMIEK.jpg,8,11,0.666663646697998,False
+data/real_test/Grape___Black_rot/80111791.jpg,8,8,0.9981912970542908,True
+data/real_test/Grape___Black_rot/black%20spot%20%2819%29.JPG_itok=mf4II8zq.jpg,8,8,0.9989963173866272,True
+data/real_test/Grape___Black_rot/black-rot-leaves.jpg,8,8,0.9988400340080261,True
+data/real_test/Grape___Black_rot/black_rot-grape_leaf.jpeg.jpg,8,1,0.9694650769233704,False
+data/real_test/Grape___Black_rot/Black_rot_140.jpg,8,8,0.9989963173866272,True
+data/real_test/Grape___Black_rot/Black_rot_146.jpg,8,8,0.9985735416412354,True
+data/real_test/Grape___Black_rot/Black_rot_98.jpg,8,8,0.9998807907104492,True
+data/real_test/Grape___Black_rot/Black_Rot_of_Grapes1153.jpg,8,8,0.5293987989425659,True
+data/real_test/Grape___Black_rot/Black_Rot_of_Grapes1168.jpg,8,9,0.8747819066047668,False
+data/real_test/Grape___Black_rot/Black_Rot_of_Grapes152.jpg,8,8,0.9384297728538513,True
+data/real_test/Grape___Black_rot/Black_rot_on_grape_leaves5.jpg,8,8,0.4633869528770447,True
+data/real_test/Grape___Black_rot/br-ocw-dm.jpg,8,1,0.3579027056694031,False
+data/real_test/Grape___Black_rot/br-ocw-phom.jpg,8,8,0.9294947385787964,True
+data/real_test/Grape___Black_rot/brshoot2_zoom.jpg,8,8,0.7170305252075195,True
+data/real_test/Grape___Black_rot/Captura de tela 2025-07-18 155531.png,8,8,0.9999330043792725,True
+data/real_test/Grape___Black_rot/guignardia-bidwellii-05.jpg,8,8,0.9998807907104492,True
+data/real_test/Grape___Black_rot/Guignardia_bidwellii_%28black_rot%29_on_grape_1.jpg,8,8,0.9690949320793152,True
+data/real_test/Grape___Black_rot/image_original.jpeg_1495058317.jpg,8,8,0.9219363927841187,True
+data/real_test/Grape___Black_rot/june-9-0181.jpg,8,10,0.93904709815979,False
+data/real_test/Grape___Esca_(Black_Measles)/6CDZd0qx-2AHW9z10ZOrtnDFek2fV8fOHVAUB0xtHcMnJWtVuRxOWFCvH5CWP-4qn8iiwT3mLvekYHz5yN1yqTSB_QY3oDYmWQEInNm3eRzDosUq6kApom8XsqsO-j0nay2H1fQO7mqj-bf8tiyfnbHjfStoN6O9xdC1YwVzaB8XNoUAq_M4T-vd7BnVWhq6.jpg,9,9,0.9999042749404907,True
+data/real_test/Grape___Esca_(Black_Measles)/esca191.jpg,9,9,0.9999933242797852,True
+data/real_test/Grape___Esca_(Black_Measles)/esca204.jpg,9,9,0.9999991655349731,True
+data/real_test/Grape___Esca_(Black_Measles)/esca230.jpg,9,9,0.9999998807907104,True
+data/real_test/Grape___Esca_(Black_Measles)/esca233.jpg,9,9,1.0,True
+data/real_test/Grape___Esca_(Black_Measles)/esca281.jpg,9,9,0.9979614019393921,True
+data/real_test/Grape___Esca_(Black_Measles)/esca401.jpg,9,9,0.9999929666519165,True
+data/real_test/Grape___Esca_(Black_Measles)/esca429.jpg,9,9,0.9991777539253235,True
+data/real_test/Grape___Esca_(Black_Measles)/esca431.jpg,9,9,1.0,True
+data/real_test/Grape___Esca_(Black_Measles)/esca507.jpg,9,9,0.9999998807907104,True
+data/real_test/Grape___Esca_(Black_Measles)/esca631.jpg,9,9,1.0,True
+data/real_test/Grape___Esca_(Black_Measles)/esca703.jpg,9,9,1.0,True
+data/real_test/Grape___Esca_(Black_Measles)/esca711.jpg,9,9,1.0,True
+data/real_test/Grape___Esca_(Black_Measles)/esca838.jpg,9,9,0.9996742010116577,True
+data/real_test/Grape___Esca_(Black_Measles)/esca879.jpg,9,9,1.0,True
+data/real_test/Grape___Esca_(Black_Measles)/h6Z6iM7ddUOW3PW5oil024-i03ItSTHZC8u4oGmm368Rze5rK3rxvtCoxOK3VgjEc-y4pbPq6HZfNSW8wx8aWSnr1ac8KIIjloReAgNA1OU67wtlTC_3u5IeSsPUmS8TdZYcbxHXJB-xZvg2PXwd43E4EhX4bdX1PZd9vaPQpM05OITFpS8HjMiCsMoshLpN.jpg,9,9,0.9252533912658691,True
+data/real_test/Grape___Esca_(Black_Measles)/im_00045.png,9,9,1.0,True
+data/real_test/Grape___Esca_(Black_Measles)/im_00084.png,9,9,1.0,True
+data/real_test/Grape___Esca_(Black_Measles)/im_00088.png,9,9,0.9999738931655884,True
+data/real_test/Grape___Esca_(Black_Measles)/y4t4PghWCJPerLNqcL4FsUYg0YP6nDG754U5lg16zBuHqtZNsscF6qgMZMkhHOftwcfu2aP_VBtPpQhR0jRpYpZyXUdqZt1lwr3h98RZkvis0sA90UZ9gZyHhwdZeAoV8EL3QJzBge23lhB7D8X6hFZK38NKNjFU--jxco37hbV7-H0s9tc3RLELkI6aDIpR.jpg,9,9,0.9999912977218628,True
+data/real_test/Grape___healthy/11.jpg,11,11,0.9999940395355225,True
+data/real_test/Grape___healthy/3.jpg,11,11,0.9999978542327881,True
+data/real_test/Grape___healthy/7.jpg,11,11,0.9999996423721313,True
+data/real_test/Grape___healthy/a612b7d21a37f6ae3aa6d5a46b9f7eef.jpg,11,8,0.674692690372467,False
+data/real_test/Grape___healthy/blue-grape-cluster-leaves-3323887.jpg,11,11,0.7662482261657715,True
+data/real_test/Grape___healthy/dsc00849.jpg,11,11,0.996317982673645,True
+data/real_test/Grape___healthy/grape-leaf-with-water-drops-41813-1920x1080.jpg,11,11,0.9999983310699463,True
+data/real_test/Grape___healthy/grape-leaves-2.jpg,11,11,0.9985595345497131,True
+data/real_test/Grape___healthy/grape-leaves-3368435.jpg,11,11,0.9999990463256836,True
+data/real_test/Grape___healthy/grape-leaves1.jpg,11,11,0.999948263168335,True
+data/real_test/Grape___healthy/grape2b.jpg,11,11,0.9997314810752869,True
+data/real_test/Grape___healthy/grapeleaf4.JPG.jpg,11,11,0.9999947547912598,True
+data/real_test/Grape___healthy/healthy1041.jpg,11,11,0.9981327652931213,True
+data/real_test/Grape___healthy/healthy303.jpg,11,11,0.99998939037323,True
+data/real_test/Grape___healthy/IMG_20150511_095517.jpg,11,11,0.9893463253974915,True
+data/real_test/Grape___healthy/IMG_2666.jpg,11,11,0.9996978044509888,True
+data/real_test/Grape___healthy/img_4534.jpg,11,11,0.9999003410339355,True
+data/real_test/Grape___healthy/mourvedre3.jpg,11,11,0.9999992847442627,True
+data/real_test/Grape___healthy/trim-the-stem.jpg,11,8,0.8054150342941284,False
+data/real_test/Grape___healthy/WildGrapeLeaf_cutout.jpg,11,11,0.9999825954437256,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/16.jpg,10,10,0.9997418522834778,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/4.jpg,10,10,0.9812187552452087,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/large1.jpg,10,10,0.7951310276985168,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight004.jpg,10,10,0.9999974966049194,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight008.jpg,10,10,0.9999994039535522,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight014.jpg,10,10,0.9999997615814209,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight016.jpg,10,10,1.0,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight018.jpg,10,10,0.9965761303901672,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight047.jpg,10,10,1.0,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight067.jpg,10,10,1.0,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight130.jpg,10,10,1.0,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight133.jpg,10,10,1.0,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight135.jpg,10,10,0.9999992847442627,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight167.jpg,10,10,0.9999980926513672,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight173.jpg,10,10,1.0,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight206.jpg,10,10,0.9999978542327881,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight208.jpg,10,10,1.0,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight230.jpg,10,10,0.9999984502792358,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight245.jpg,10,10,0.9999809265136719,True
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/leaf blight257.jpg,10,10,1.0,True
+data/real_test/Potato___Early_blight/1.jpg,12,12,0.9999959468841553,True
+data/real_test/Potato___Early_blight/10.jpg,12,12,0.9987924098968506,True
+data/real_test/Potato___Early_blight/14.jpg,12,13,0.7979559898376465,False
+data/real_test/Potato___Early_blight/15.jpg,12,12,0.9020310044288635,True
+data/real_test/Potato___Early_blight/16.png,12,17,0.6123656034469604,False
+data/real_test/Potato___Early_blight/17.jpg,12,12,0.99968421459198,True
+data/real_test/Potato___Early_blight/19.jpg,12,12,0.9999278783798218,True
+data/real_test/Potato___Early_blight/2.jpg,12,12,0.9893339276313782,True
+data/real_test/Potato___Early_blight/4.jpg,12,12,0.7283614873886108,True
+data/real_test/Potato___Early_blight/9.jpg,12,19,0.8623788356781006,False
+data/real_test/Potato___Early_blight/agriculture-potato-early-blight-leaf-symptoms-on-a-potato-leaf-caused-picture-id586884353.jpg,12,12,0.9999003410339355,True
+data/real_test/Potato___Early_blight/alternaria%20%2824%29.JPG.jpg,12,12,0.99998939037323,True
+data/real_test/Potato___Early_blight/Early%20Blight%20-%20Potatoes.ashx_w=350.jpg,12,12,0.9988948702812195,True
+data/real_test/Potato___Early_blight/early-blight-potato-2-1024x684.jpg,12,12,0.9203144311904907,True
+data/real_test/Potato___Early_blight/Early-Blight-Potato-whole-leaf-2_7-7-17_0962-CROP.jpg,12,19,0.9949774146080017,False
+data/real_test/Potato___Early_blight/potato-blight-leaf.jpg,12,12,0.9971833825111389,True
+data/real_test/Potato___Early_blight/Potato-earlyblight2.jpg,12,12,0.8854775428771973,True
+data/real_test/Potato___Early_blight/potatoaltkc.jpg,12,8,0.9875827431678772,False
+data/real_test/Potato___Early_blight/potato_early-blight_03_zoom.jpg,12,12,0.999990701675415,True
+data/real_test/Potato___Early_blight/potato_early-blight_04_zoom.jpg,12,12,0.630273163318634,True
+data/real_test/Potato___healthy/20230802_115527375.jpg,14,14,0.99998939037323,True
+data/real_test/Potato___healthy/20230802_115928713.jpg,14,14,0.9999935626983643,True
+data/real_test/Potato___healthy/20230816_121606.jpg,14,14,0.9990900754928589,True
+data/real_test/Potato___healthy/healthy (101).JPG,14,14,0.9999740123748779,True
+data/real_test/Potato___healthy/healthy (182).jpg,14,14,0.9999992847442627,True
+data/real_test/Potato___healthy/healthy (199).jpg,14,14,0.9999707937240601,True
+data/real_test/Potato___healthy/healthy (2).jpg,14,14,0.9998072981834412,True
+data/real_test/Potato___healthy/healthy (24).JPG,14,14,0.9991891980171204,True
+data/real_test/Potato___healthy/healthy (417).jpg,14,14,0.9943344593048096,True
+data/real_test/Potato___healthy/healthy (46).jpg,14,14,0.995937705039978,True
+data/real_test/Potato___healthy/healthy (49).JPG,14,14,0.839024007320404,True
+data/real_test/Potato___healthy/healthy5127.jpg,14,14,0.9999620914459229,True
+data/real_test/Potato___healthy/healthy5130.jpg,14,14,1.0,True
+data/real_test/Potato___healthy/healthy5181.jpg,14,14,1.0,True
+data/real_test/Potato___healthy/healthy5185.jpg,14,14,0.9999998807907104,True
+data/real_test/Potato___healthy/healthy5231.jpg,14,14,0.9999860525131226,True
+data/real_test/Potato___healthy/healthy5238.jpg,14,14,0.8135643005371094,True
+data/real_test/Potato___healthy/healthy5277.jpg,14,14,0.999998927116394,True
+data/real_test/Potato___healthy/healthy5283.jpg,14,14,0.9999963045120239,True
+data/real_test/Potato___healthy/healthy5359.jpg,14,14,0.9999874830245972,True
+data/real_test/Potato___Late_blight/2619_600.jpg,13,0,0.8545377850532532,False
+data/real_test/Potato___Late_blight/286_1600.jpg,13,13,0.9669666886329651,True
+data/real_test/Potato___Late_blight/2976_1600.jpg,13,13,0.9999961853027344,True
+data/real_test/Potato___Late_blight/4-late-blight-cmyk-opt.jpeg.jpg,13,13,0.9997130036354065,True
+data/real_test/Potato___Late_blight/4442_1600.jpg,13,13,0.6812218427658081,True
+data/real_test/Potato___Late_blight/45035_1.jpg,13,13,0.9999895095825195,True
+data/real_test/Potato___Late_blight/460_1600.jpg,13,13,0.9990435242652893,True
+data/real_test/Potato___Late_blight/B2650062-Potato_late_blight-SPL.jpg,13,13,0.9999982118606567,True
+data/real_test/Potato___Late_blight/fig1a_500.jpg,13,20,0.5935958623886108,False
+data/real_test/Potato___Late_blight/foliar_late_blight.jpg,13,13,0.9867776036262512,True
+data/real_test/Potato___Late_blight/Late+blight+on+potato.jpg,13,13,0.9999933242797852,True
+data/real_test/Potato___Late_blight/Late-Blight-336x437.jpg,13,13,0.995789110660553,True
+data/real_test/Potato___Late_blight/lateblightlesions_1.jpg,13,13,0.7701367735862732,True
+data/real_test/Potato___Late_blight/lb7_l.jpg,13,13,0.9138138294219971,True
+data/real_test/Potato___Late_blight/phytophthora-infestans-late-blight-or-potato-blight-on-the-haulm-of-EHW1RD.jpg,13,13,0.9971479773521423,True
+data/real_test/Potato___Late_blight/phytophthora-infestans-potato-blight-first-foliar-symptoms-on-solanum-EJKRCK.jpg,13,13,0.485382080078125,True
+data/real_test/Potato___Late_blight/potato-blight-showing-on-potato-plant-leaves-KJ70DB.jpg,13,0,0.4818621873855591,False
+data/real_test/Potato___Late_blight/Potato-late-blight-in-field-trial-1.jpg,13,13,0.9991016387939453,True
+data/real_test/Potato___Late_blight/potato_late-blight_05_zoom.jpg,13,13,0.9999967813491821,True
+data/real_test/Potato___Late_blight/Symptom_potato_late_blight.jpg,13,12,0.5324548482894897,False
+data/real_test/Tomato___Bacterial_spot/1.jpg,15,10,0.9121988415718079,False
+data/real_test/Tomato___Bacterial_spot/20809116-standard.jpg,15,15,0.5094578266143799,True
+data/real_test/Tomato___Bacterial_spot/4.jpg,15,15,0.8363915085792542,True
+data/real_test/Tomato___Bacterial_spot/6+1+09+019.jpg,15,15,0.9356495141983032,True
+data/real_test/Tomato___Bacterial_spot/6.jpg,15,15,0.884015679359436,True
+data/real_test/Tomato___Bacterial_spot/9.jpg,15,15,0.9997475743293762,True
+data/real_test/Tomato___Bacterial_spot/august-11-early-leaf-blight-single-leaf.jpg,15,19,0.7817909717559814,False
+data/real_test/Tomato___Bacterial_spot/bacterial%20leaf%20spot.jpg,15,17,0.5314868092536926,False
+data/real_test/Tomato___Bacterial_spot/bacterial-speck-tomato-3.jpg,15,15,0.9999996423721313,True
+data/real_test/Tomato___Bacterial_spot/bacterialSpeck03510339f27656b-1scmgh1.jpg,15,19,0.9540534019470215,False
+data/real_test/Tomato___Bacterial_spot/Black-Bacterial-Spot-tomatoes.jpg,15,15,0.9998210072517395,True
+data/real_test/Tomato___Bacterial_spot/Bs80_hight.jpg,15,19,0.9911581873893738,False
+data/real_test/Tomato___Bacterial_spot/CankerFoliar-copy-50-QUALITY-122b09b.jpg,15,22,0.6378854513168335,False
+data/real_test/Tomato___Bacterial_spot/Corynespora_cassiicola_Ring-Spot_Symptoms_in_Tomato_Leaves.png,15,15,0.9650008082389832,True
+data/real_test/Tomato___Bacterial_spot/Figure-3-7.jpg,15,19,0.957456648349762,False
+data/real_test/Tomato___Bacterial_spot/PHOTO_1333642740144.jpg,15,15,0.9909233450889587,True
+data/real_test/Tomato___Bacterial_spot/septoria-leaf-spot-in-tomatoes.jpg,15,15,0.9988114833831787,True
+data/real_test/Tomato___Bacterial_spot/septoria-leaf-spot-treatment-leaf-spot-septoria-leaf-spot-soil-treatment-septoria-leaf-spot-tomato-organic-treatment.jpg,15,15,0.9978418350219727,True
+data/real_test/Tomato___Bacterial_spot/Septoria_tomato_Margaret%20B_p8170755_0002_25004.jpg,15,19,0.6419272422790527,False
+data/real_test/Tomato___Bacterial_spot/tomaty36.jpg,15,15,0.924164891242981,True
+data/real_test/Tomato___Early_blight_Target_spot/1058_0.jpeg_itok=OQkdtxgv.jpg,16,16,0.7427656650543213,True
+data/real_test/Tomato___Early_blight_Target_spot/2.jpg,16,19,0.9997979998588562,False
+data/real_test/Tomato___Early_blight_Target_spot/36-early-blight-concentric-rings.jpg,16,16,0.9992115497589111,True
+data/real_test/Tomato___Early_blight_Target_spot/5086-early.jpg,16,16,0.9853811860084534,True
+data/real_test/Tomato___Early_blight_Target_spot/6.jpg,16,19,0.8680449724197388,False
+data/real_test/Tomato___Early_blight_Target_spot/8.jpg,16,19,0.9966257810592651,False
+data/real_test/Tomato___Early_blight_Target_spot/8950022d45978228d5e44a35183efdb9--tomatoes-dyi.jpg,16,17,0.9903932213783264,False
+data/real_test/Tomato___Early_blight_Target_spot/confused-bacterial-canker-early-blight-zoom.JPG.jpg,16,16,0.873140811920166,True
+data/real_test/Tomato___Early_blight_Target_spot/early-blight-in-high-tunnel-tomatoes-19tm74h.jpg,16,17,0.9818227291107178,False
+data/real_test/Tomato___Early_blight_Target_spot/early-blight-of-tomato-8-original.jpg,16,19,0.6420425176620483,False
+data/real_test/Tomato___Early_blight_Target_spot/Early-bligh_t.jpg,16,8,0.911014199256897,False
+data/real_test/Tomato___Early_blight_Target_spot/earlyblightresize.jpg,16,16,0.9999932050704956,True
+data/real_test/Tomato___Early_blight_Target_spot/earlyblighttomato.jpg,16,16,0.6692754030227661,True
+data/real_test/Tomato___Early_blight_Target_spot/early_blight1.jpg,16,16,0.9795328974723816,True
+data/real_test/Tomato___Early_blight_Target_spot/EBTomato.jpg,16,16,0.9998236298561096,True
+data/real_test/Tomato___Early_blight_Target_spot/IMG_0590_JPG.rf.aa99a2e7f92f538182c73ff9b4018dac.jpg,16,19,0.6710337996482849,False
+data/real_test/Tomato___Early_blight_Target_spot/IMG_1302.jpeg,16,15,0.9239231944084167,False
+data/real_test/Tomato___Early_blight_Target_spot/stock-photo-tomato-plants-infected-by-the-late-blight-plant-pathogen-phytophthora-infestans-macro-539209615.jpg,16,19,0.8717782497406006,False
+data/real_test/Tomato___Early_blight_Target_spot/tomato_D2b-Early-blight---RPitblado_zoom.jpg,16,16,0.7280642986297607,True
+data/real_test/Tomato___Early_blight_Target_spot/tomato_early-blight_02_zoom.jpg,16,15,0.9973537921905518,False
+data/real_test/Tomato___healthy/17371378-tomato-leaf.jpg,23,23,0.9027029275894165,True
+data/real_test/Tomato___healthy/2013-08-20-03.jpg,23,22,0.970970094203949,False
+data/real_test/Tomato___healthy/20130609_151253_zpsc7d93f62.jpg,23,17,0.9047756791114807,False
+data/real_test/Tomato___healthy/20140818-tomato-sauce-vicky-wasik-1.jpg,23,23,0.8063830733299255,True
+data/real_test/Tomato___healthy/2015-09-17-01.jpg,23,23,0.9990416169166565,True
+data/real_test/Tomato___healthy/curling-issues.jpg,23,23,0.997195839881897,True
+data/real_test/Tomato___healthy/depositphotos_120361722-stock-photo-tomato-leaf-closeup.jpg,23,23,0.9999785423278809,True
+data/real_test/Tomato___healthy/depositphotos_7182856-stock-photo-tomato-leaf.jpg,23,23,0.9999299049377441,True
+data/real_test/Tomato___healthy/fpls-08-01602-g001.jpg,23,23,0.9995218515396118,True
+data/real_test/Tomato___healthy/h102.jpg,23,23,0.9993318915367126,True
+data/real_test/Tomato___healthy/h104_mirror_vertical.jpg,23,23,0.999152421951294,True
+data/real_test/Tomato___healthy/h20_change_90.jpg,23,23,0.9999775886535645,True
+data/real_test/Tomato___healthy/h82_mirror.jpg,23,23,0.9975171089172363,True
+data/real_test/Tomato___healthy/img_1028.jpg,23,23,0.9460932016372681,True
+data/real_test/Tomato___healthy/img_6635.jpg,23,23,0.9656166434288025,True
+data/real_test/Tomato___healthy/Leaves-of-Tomato.jpg,23,11,0.7446175217628479,False
+data/real_test/Tomato___healthy/russian-2-319-dt-2010-leaves-high-tunnel-9-29-2014-c.jpg,23,23,0.9917763471603394,True
+data/real_test/Tomato___healthy/tomato-leaf-26180166.jpg,23,23,0.9368611574172974,True
+data/real_test/Tomato___healthy/tomato-leaf-6291945.jpg,23,23,0.9998949766159058,True
+data/real_test/Tomato___healthy/tomato-leaf-isolated-white-34309524.jpg,23,23,0.9999936819076538,True
+data/real_test/Tomato___Late_blight/924977LateBlightLeaf.jpg,17,17,0.9908832907676697,True
+data/real_test/Tomato___Late_blight/dsc_4621c.jpg,17,17,0.6269174218177795,True
+data/real_test/Tomato___Late_blight/late-blight-phytophthora-infestans-damage-to-tomato-leaves-and-fruit-cmnxnf.jpg,17,17,0.5469529628753662,True
+data/real_test/Tomato___Late_blight/late-blight-tom-leaf.jpg,17,17,0.5559309124946594,True
+data/real_test/Tomato___Late_blight/late-blight-tomato.jpg,17,17,0.891905665397644,True
+data/real_test/Tomato___Late_blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,17,17,0.9794711470603943,True
+data/real_test/Tomato___Late_blight/LateBlightLeaf.jpg,17,17,0.9900388121604919,True
+data/real_test/Tomato___Late_blight/lateblightTom_lesion.jpg,17,17,0.9998621940612793,True
+data/real_test/Tomato___Late_blight/late_blight1.jpg,17,17,0.5193173289299011,True
+data/real_test/Tomato___Late_blight/late_blight_tomato_leaf.jpg,17,17,0.9308657050132751,True
+data/real_test/Tomato___Late_blight/Lb18_hight.jpg,17,17,0.9999990463256836,True
+data/real_test/Tomato___Late_blight/lb2.jpg,17,17,0.9616918563842773,True
+data/real_test/Tomato___Late_blight/Lb22_mirror.jpg,17,17,0.9591236710548401,True
+data/real_test/Tomato___Late_blight/Lb26_change_180.jpg,17,19,0.2004481554031372,False
+data/real_test/Tomato___Late_blight/lbleaf.jpg,17,17,0.9996534585952759,True
+data/real_test/Tomato___Late_blight/lb_leaf_lesions2x1200.jpg,17,17,0.9983776807785034,True
+data/real_test/Tomato___Late_blight/Tomato-Alternaria-Early-Blight.jpg,17,13,0.9310757517814636,False
+data/real_test/Tomato___Late_blight/Tomato-late-blight-leaf-Margaret-McGrath-Cornell-Bugwood.jpg,17,17,0.8400052189826965,True
+data/real_test/Tomato___Late_blight/tomato-late-blight-phytophthora-infestans-on-tomato-leaves-a15ym0.jpg,17,13,0.9557657837867737,False
+data/real_test/Tomato___Late_blight/tomato_late-blight_01_zoom.jpg,17,17,0.9978815913200378,True
+data/real_test/Tomato___Leaf_Mold/119B_Tom_Mold.jpg,18,17,0.8590095639228821,False
+data/real_test/Tomato___Leaf_Mold/23600077_1572609202782510_2145699867_o.jpg,18,23,0.6236743927001953,False
+data/real_test/Tomato___Leaf_Mold/24580_03.jpg,18,18,1.0,True
+data/real_test/Tomato___Leaf_Mold/ArticleImage.aspx_imgid=4987.jpg,18,13,0.4685731828212738,False
+data/real_test/Tomato___Leaf_Mold/B%29-Leafunsidecladosp-envez.jpg,18,12,0.9018323421478271,False
+data/real_test/Tomato___Leaf_Mold/black%20leaf%20mold%20%284%29.JPG_itok=DIIUw9JU.jpg,18,18,0.9682982563972473,True
+data/real_test/Tomato___Leaf_Mold/Blm27_mirror.jpg,18,17,0.9893613457679749,False
+data/real_test/Tomato___Leaf_Mold/Fig.%2016_opt.jpg,18,18,1.0,True
+data/real_test/Tomato___Leaf_Mold/gray-leaf-spot-300x225.jpg,18,17,0.7292183637619019,False
+data/real_test/Tomato___Leaf_Mold/image233.jpg,18,18,0.9999855756759644,True
+data/real_test/Tomato___Leaf_Mold/IMG_1261.jpg,18,18,1.0,True
+data/real_test/Tomato___Leaf_Mold/IMG_7442%20resized_0.preview.jpg,18,15,0.9638300538063049,False
+data/real_test/Tomato___Leaf_Mold/Leaf-mold3.jpg,18,21,0.5234668850898743,False
+data/real_test/Tomato___Leaf_Mold/leaf_mold1.jpg,18,12,0.3361835181713104,False
+data/real_test/Tomato___Leaf_Mold/Ormvn.jpg,18,18,0.8424872159957886,True
+data/real_test/Tomato___Leaf_Mold/P1020365.jpg,18,8,0.9257287979125977,False
+data/real_test/Tomato___Leaf_Mold/SxjLQqhWyzJoo5-pM1o1aa_VN6qShpjtOpcaH8iNm73Qswy8cDPK2W8J_xZPqXqHwxVZGdimI5g1JmE09kEPHEbcRdGW4ztv9YUoscxDxXjRGBDES3tqGebaZ-xQA-pIeHfpSelkJV9w9PIFz2gA7bXjcQb84J5x5aevf6e5OoO0634RFdke5N_cGwD8GWfp.jpg,18,18,1.0,True
+data/real_test/Tomato___Leaf_Mold/tdisease6.jpg,18,18,0.9999998807907104,True
+data/real_test/Tomato___Leaf_Mold/Tomato+leaf+mold.jpg,18,17,0.9913288354873657,False
+data/real_test/Tomato___Leaf_Mold/TomatoLeafMold2-50QUALITY-1b89zfs.jpg,18,18,1.0,True
+data/real_test/Tomato___Septoria_leaf_spot/1.jpg,19,1,0.6016589403152466,False
+data/real_test/Tomato___Septoria_leaf_spot/10.jpg,19,19,0.9977853298187256,True
+data/real_test/Tomato___Septoria_leaf_spot/11.jpg,19,19,0.9938597679138184,True
+data/real_test/Tomato___Septoria_leaf_spot/17.png,19,19,0.9999485015869141,True
+data/real_test/Tomato___Septoria_leaf_spot/19.png,19,19,0.9999921321868896,True
+data/real_test/Tomato___Septoria_leaf_spot/2UKdi2RkYsaSmLnoLgQfD_2bL2VHo163xID_0WxcRMj3TSVlq1cGckAmvs1KyrXlZUnHTLrYMTnX811fj7MnVXrjWTpnudZVCGPFtA5fBa7h3JXoKV5bWGao6tlNR6F1GULlzuPvJ11uMp3LA5u68lvQ8BMAWZMoAVH1HNYBPuX8JFx4iM_HWm3KKh0DFgTs.jpg,19,19,0.9936270713806152,True
+data/real_test/Tomato___Septoria_leaf_spot/3.jpg,19,8,0.7670864462852478,False
+data/real_test/Tomato___Septoria_leaf_spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,19,19,0.9404665231704712,True
+data/real_test/Tomato___Septoria_leaf_spot/confused-early-blight-septoria-zoom.jpg,19,19,0.6450830698013306,True
+data/real_test/Tomato___Septoria_leaf_spot/pp1244-05.jpeg.jpg,19,19,0.9897158741950989,True
+data/real_test/Tomato___Septoria_leaf_spot/Septoria%2Bleaf%2Bspot.tomato.JPG.jpg,19,19,0.9998248219490051,True
+data/real_test/Tomato___Septoria_leaf_spot/septoria+tomato.jpg,19,15,0.9754317998886108,False
+data/real_test/Tomato___Septoria_leaf_spot/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg,19,19,0.9979070425033569,True
+data/real_test/Tomato___Septoria_leaf_spot/septoria-leaf-spot-tomatoes2x2400-202yoxg.jpg,19,19,0.9998834133148193,True
+data/real_test/Tomato___Septoria_leaf_spot/septoria-leafspot-on-tomato-leaf-rp-c.jpg,19,19,0.49189257621765137,True
+data/real_test/Tomato___Septoria_leaf_spot/Septoria_Leaf_Spot_of_Tomato187.jpg,19,15,0.6280728578567505,False
+data/real_test/Tomato___Septoria_leaf_spot/tomato-badleaves.jpg,19,15,0.9818356037139893,False
+data/real_test/Tomato___Septoria_leaf_spot/tomato-blight-treatment-blight.jpg,19,15,0.9941568374633789,False
+data/real_test/Tomato___Septoria_leaf_spot/tomato-disease-septoria-leaf-spot-d7e1x9.jpg,19,19,0.9895329475402832,True
+data/real_test/Tomato___Septoria_leaf_spot/Tomato_Septoria_Leaf_Spot.jpg,19,19,0.9998749494552612,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/16.jpg,20,20,0.9996277093887329,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/19.jpg,20,20,0.999943733215332,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/20.jpg,20,20,0.9991081357002258,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/21.jpg,20,20,0.9999508857727051,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/25.jpg,20,20,0.9999793767929077,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/26.jpg,20,20,0.9998296499252319,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/27.jpg,20,20,0.9126948118209839,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/29.jpg,20,20,0.997564435005188,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/31.jpg,20,14,0.828652560710907,False
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/32.jpg,20,20,0.999990701675415,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/33.jpg,20,20,0.9979350566864014,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/36.jpg,20,20,0.9495747685432434,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/38.jpg,20,13,0.7458906769752502,False
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/4.jpg,20,20,0.9906655550003052,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/40.jpg,20,5,0.8510528206825256,False
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/8.jpg,20,20,0.6452949047088623,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/IMG_3820_%02d.jpg,20,16,0.2270817756652832,False
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/IMG_3842_%02d.jpg,20,20,0.9958083629608154,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/IMG_3994_%02d.jpg,20,20,0.9984377026557922,True
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/Mitey Problem2.jpg,20,20,0.9999992847442627,True
+data/real_test/Tomato___Tomato_mosaic_virus/0gigHTtfyAPabbdCSuSUMe5IJI0jlvaRXclwvOrHMR-YF3Q6z-S4piOoiC-xH5DX8FviO4DdRRiVBgvm9E-J4nbTTwMfFLUa4h3U4oHiAR8xbGH-q1acXzFRvA1RYAgkae4KvpETseTy1KHYfXf7LAgSB1AAea0T9ADkPGaSsoFYAcNBLGUjwZakA8OYw1KO.jpg,22,22,0.999678373336792,True
+data/real_test/Tomato___Tomato_mosaic_virus/1.jpg,22,18,0.8652206063270569,False
+data/real_test/Tomato___Tomato_mosaic_virus/10.jpg,22,22,0.9998894929885864,True
+data/real_test/Tomato___Tomato_mosaic_virus/13.jpg,22,22,0.9990596175193787,True
+data/real_test/Tomato___Tomato_mosaic_virus/16.jpg,22,22,0.8837995529174805,True
+data/real_test/Tomato___Tomato_mosaic_virus/21.jpg,22,22,0.9909288287162781,True
+data/real_test/Tomato___Tomato_mosaic_virus/23.jpg,22,22,0.9973873496055603,True
+data/real_test/Tomato___Tomato_mosaic_virus/3.jpg,22,21,0.9792138934135437,False
+data/real_test/Tomato___Tomato_mosaic_virus/5.jpg,22,22,0.9999442100524902,True
+data/real_test/Tomato___Tomato_mosaic_virus/8.jpg,22,22,0.9741655588150024,True
+data/real_test/Tomato___Tomato_mosaic_virus/DSC02246.JPG.jpg,22,22,0.9928721785545349,True
+data/real_test/Tomato___Tomato_mosaic_virus/test_325.jpg,22,20,0.9189519882202148,False
+data/real_test/Tomato___Tomato_mosaic_virus/test_376.jpg,22,22,0.29908666014671326,True
+data/real_test/Tomato___Tomato_mosaic_virus/test_399.jpg,22,21,0.7359458804130554,False
+data/real_test/Tomato___Tomato_mosaic_virus/tomato-mosaic-virus-disease-on-260nw-559799638.jpg,22,13,0.5268383026123047,False
+data/real_test/Tomato___Tomato_mosaic_virus/tomato-mosaic-virus-disease-on-260nw-625499777.jpg,22,22,0.9999418258666992,True
+data/real_test/Tomato___Tomato_mosaic_virus/tomato-mosaic-virus-leaf.jpg,22,17,0.6236324906349182,False
+data/real_test/Tomato___Tomato_mosaic_virus/tomatodisease001sm.jpg,22,23,0.9973612427711487,False
+data/real_test/Tomato___Tomato_mosaic_virus/tomato_virus_01_zoom.jpg,22,22,0.9999961853027344,True
+data/real_test/Tomato___Tomato_mosaic_virus/train_1737.jpg,22,16,0.8698682188987732,False
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/1.jpg,21,18,0.2810104489326477,False
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/1342017-162221-44540.jpg,21,21,0.8584570288658142,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/18071.img.jpg,21,21,0.9974707365036011,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/20.jpg,21,15,0.46803033351898193,False
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/28619919393_7ef44acccc_b.jpg,21,21,0.9738765954971313,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/8e60bae9f613f360403943f108a03083.jpg,21,21,0.5998351573944092,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/DSC01999.JPG.jpg,21,21,0.6487872004508972,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/DSC02006.JPG.jpg,21,21,0.9990748167037964,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/dscn1652cropped.jpg,21,21,0.978816568851471,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/leaf%20curl_3.jpg,21,21,0.9999771118164062,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/psyllid-yellows.jpg,21,21,0.7856309413909912,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/s-prasanth-kumar-young-scientist-awarded-presentation-2-728.jpg,21,21,0.9995896220207214,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/tj5itxzunn3k.jpg,21,22,0.9844194054603577,False
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/tomato-yellow-leaf-curl-disease.jpg,21,21,0.999868631362915,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/tomato-yellow-leaf-curl-virus-symptoms-on-tomato-leaves-on-plants-ACGAME.jpg,21,21,0.8938676118850708,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/tomatoyellowleafcurlcropped.jpg,21,21,0.9997263550758362,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/TYLCV-tomate-DB-441-170.jpg,21,21,0.9999991655349731,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/tylcv1-.jpg,21,21,0.9998167157173157,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/TYLCV1.jpg,21,21,0.9995645880699158,True
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/virus1.jpg,21,21,0.998691737651825,True

@@ -1,0 +1,2 @@
+model,images,epochs,best_epoch,val_loss,val_acc,val_macro_f1,minutes
+mobilenet_v3_large,originals,8,7,0.0067,0.9979,0.9969,65.4

@@ -1,0 +1,16 @@
+# data and models (too heavy for Git)
+/data/
+models/
+doc/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# virtual environments
+.venv/
+venv/
+
+# misc
+.ipynb_checkpoints/
+.DS_Store

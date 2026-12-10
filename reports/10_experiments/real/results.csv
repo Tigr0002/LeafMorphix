@@ -1,0 +1,5 @@
+name,arch,real_share,aug,epochs,seed,orig_acc,orig_f1,comp_acc,comp_f1,real_acc,real_f1,minutes
+real_strong,mobilenet_v3_large,0.2,strong,8,42,0.9716,0.9714,0.9641,0.9613,0.7802,0.7542,78.1
+real_basic,mobilenet_v3_large,0.2,basic,8,42,0.9913,0.9905,0.9824,0.9794,0.7656,0.7314,77.9
+pv_basic,mobilenet_v3_large,0.0,basic,8,42,0.9911,0.9894,0.9857,0.9833,0.2344,0.1572,74.4
+pv_strong,mobilenet_v3_large,0.0,strong,8,42,0.9838,0.9837,0.9695,0.9687,0.3297,0.2795,74.4

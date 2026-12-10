@@ -1,0 +1,26 @@
+class,precision,recall,f1,support
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.961,0.961,0.961,77
+Corn_(maize)___Northern_Leaf_Blight,0.9797,0.9797,0.9797,148
+Tomato___Target_Spot,0.9952,0.9952,0.9952,210
+Tomato___Spider_mites Two-spotted_spider_mite,0.996,0.996,0.996,251
+Tomato___Leaf_Mold,0.9931,1.0,0.9965,143
+Tomato___Early_blight,1.0,0.9933,0.9967,150
+Tomato___Bacterial_spot,1.0,0.9968,0.9984,317
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.9988,1.0,0.9994,803
+Corn_(maize)___healthy,1.0,1.0,1.0,175
+Grape___Black_rot,1.0,1.0,1.0,177
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),1.0,1.0,1.0,162
+Apple___Apple_scab,1.0,1.0,1.0,94
+Apple___healthy,1.0,1.0,1.0,246
+Apple___Cedar_apple_rust,1.0,1.0,1.0,42
+Corn_(maize)___Common_rust_,1.0,1.0,1.0,179
+Apple___Black_rot,1.0,1.0,1.0,93
+Potato___healthy,1.0,1.0,1.0,23
+Potato___Late_blight,1.0,1.0,1.0,149
+Potato___Early_blight,1.0,1.0,1.0,150
+Grape___healthy,1.0,1.0,1.0,64
+Grape___Esca_(Black_Measles),1.0,1.0,1.0,208
+Tomato___Late_blight,1.0,1.0,1.0,287
+Tomato___Septoria_leaf_spot,1.0,1.0,1.0,265
+Tomato___Tomato_mosaic_virus,1.0,1.0,1.0,56
+Tomato___healthy,1.0,1.0,1.0,239

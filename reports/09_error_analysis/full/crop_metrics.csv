@@ -1,0 +1,6 @@
+true_crop,images,accuracy
+Apple,475,1.0
+Corn,579,0.9896
+Grape,611,1.0
+Potato,322,1.0
+Tomato,2721,0.9985

@@ -1,0 +1,7 @@
+data,model,images,accuracy,macro_f1,coverage,accuracy_on_kept,macro_f1_reliable
+pv_test,trained,4701,0.9734,0.9721,0.9381,0.9923,
+real_test,trained,480,0.7854,0.7821,0.7729,0.8733,0.7821
+pv_test,untrained,4701,0.0487,0.0328,0.0,,
+real_test,untrained,480,0.0396,0.0253,0.0,,0.0253
+overall_test,untrained,5181,0.0479,0.0329,0.0,,
+overall_test,trained,5181,0.956,0.9496,0.9228,0.9831,
