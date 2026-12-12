@@ -123,7 +123,7 @@ The scripts in `src/` are included so the work can be read and reviewed. They ar
 | `06_compose_dtd.py` | Replaces the plain PlantVillage background with DTD textures |
 | `07_prepare_real.py` | Adds real photos to the manifest, with their own splits |
 | `08_baseline.py` | Baseline model |
-| `09_error_analysis.py` | Per-class metrics, confusion matrix, confidence analysis |
+| `09_error_analysis.py` | Error analysis of the baseline: confusion matrix, weakest classes, confidence of wrong answers |
 | `10_experiments.py` | Compares real photos in train and augmentation strength |
 | `11_final_train.py` | Trains the final model |
 | `12_final_eval.py` | Picks the "not sure" threshold, one run on the test split |
