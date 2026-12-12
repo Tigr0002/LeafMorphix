@@ -53,8 +53,9 @@ Or do it from the terminal (run from the project root):
 
 ```powershell
 # Windows PowerShell
+# Windows PowerShell (curl.exe ships with Windows 10/11; keep the ".exe")
 New-Item -ItemType Directory -Force models/11_final_train/real
-Invoke-WebRequest https://github.com/Tigr0002/LeafMorphix/releases/download/v1.0/final.pt -OutFile models/11_final_train/real/final.pt
+curl.exe -L https://github.com/Tigr0002/LeafMorphix/releases/download/v1.0/final.pt -o models/11_final_train/real/final.pt
 ```
 
 ```bash
