@@ -110,6 +110,8 @@ optimistic. Each setup was trained once (one seed).
 
 Full tables and plots are in `reports/10_experiments/real/`.
 
+For what I chose and why, what worked, what did not and what I would do differently, see [WRITEUP.md](WRITEUP.md).
+
 ## How the model was built
 
 The scripts in `src/` are included so the work can be read and reviewed. They are numbered in the order they were run:
