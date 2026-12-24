@@ -1,0 +1,93 @@
+path,true,pred,confidence,correct
+data/real_test/Apple___Black_rot/39.jpg,1,3,0.999738872051239,False
+data/real_test/Tomato___Early_blight_Target_spot/ebleafb.jpg,16,12,0.9996793270111084,False
+data/real_test/Tomato___Septoria_leaf_spot/Septoria_Leaf_Spot_of_Tomato186.jpg,19,15,0.9993588328361511,False
+data/real_test/Apple___Apple_scab/d5igKFoNKHPIHWTEwt0d-zEFJ0CuxbpGNVaHRJMBEudPA01lntwRdXc4C_lPi50RaH239BR5FYfUrWzb5df9CJTxV3JsfsJaMP7GblGlsQXSAqi14eqCNRlxtI-epHNJvWAD5mG2mqZ7LLlaS3z0HIq8l1y8enWa9Z7UM3B1rze8Rcpy6qiRtv4ddwGCuggn.jpg,0,2,0.9989628791809082,False
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Corn-gray-leaf-spot-8-21.jpg,6,4,0.9986172914505005,False
+data/real_test/Apple___Cedar_apple_rust/P1020430.jpg,2,0,0.9984937906265259,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/IMG_1359.JPG.jpg,4,6,0.9980952143669128,False
+data/real_test/Tomato___Leaf_Mold/Blm43_change_180.jpg,18,17,0.9978139400482178,False
+data/real_test/Apple___Apple_scab/image0002.jpg,0,2,0.9965550899505615,False
+data/real_test/Potato___Early_blight/potatoaltkc.jpg,12,8,0.9965227842330933,False
+data/real_test/Tomato___Septoria_leaf_spot/tomato-blight-treatment-blight.jpg,19,15,0.993573009967804,False
+data/real_test/Apple___Apple_scab/inaequalis1a.jpg,0,3,0.9932418465614319,False
+data/real_test/Tomato___Tomato_mosaic_virus/tomatodisease001sm.jpg,22,23,0.9910626411437988,False
+data/real_test/Tomato___Early_blight_Target_spot/8950022d45978228d5e44a35183efdb9--tomatoes-dyi.jpg,16,17,0.9906854033470154,False
+data/real_test/Grape___Black_rot/Black_Rot_of_Grapes1153.jpg,8,10,0.9896700978279114,False
+data/real_test/Grape___Black_rot/brshoot2_zoom.jpg,8,9,0.9840492010116577,False
+data/real_test/Corn_(maize)___Common_rust_/IMG_1376-300x300.jpg,5,4,0.983539342880249,False
+data/real_test/Tomato___Septoria_leaf_spot/tomato-septoria-3.jpg,19,15,0.9827778935432434,False
+data/real_test/Corn_(maize)___Common_rust_/swcdg4.jpg,5,6,0.9794458746910095,False
+data/real_test/Potato___Late_blight/fig1a_500.jpg,13,20,0.9758892059326172,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/Ontario-Field-Crop-Report_July_27_2017_f3-1024x681.jpg,4,6,0.974338710308075,False
+data/real_test/Tomato___Early_blight_Target_spot/6.jpg,16,19,0.9737991690635681,False
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/corn_gray_leaf_spot.jpg,6,4,0.9641048908233643,False
+data/real_test/Tomato___Late_blight/late_blight_tomato_leaf_sporex1200.jpg,17,0,0.9625015258789062,False
+data/real_test/Grape___Black_rot/Black_rot_on_grape_leaves5.jpg,8,2,0.9584077000617981,False
+data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/4.jpg,10,9,0.9568353295326233,False
+data/real_test/Potato___Early_blight/Early-Blight-Potato-whole-leaf-2_7-7-17_0962-CROP.jpg,12,8,0.9567951560020447,False
+data/real_test/Tomato___Tomato_mosaic_virus/25.jpg,22,20,0.9551622271537781,False
+data/real_test/Corn_(maize)___Common_rust_/Faske%20Southern%20rust%20of%20corn.jpg,5,6,0.9541931748390198,False
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/Corn-gray-leaf-spot-8-14-15-F1.jpg,6,4,0.953037679195404,False
+data/real_test/Tomato___Leaf_Mold/IMG_7442%20resized_0.preview.jpg,18,15,0.952038049697876,False
+data/real_test/Potato___Early_blight/2.jpg,12,13,0.9472193717956543,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/18largegls0732_copy-143B1EC97E96BA58322.jpg,4,6,0.9436299800872803,False
+data/real_test/Tomato___Leaf_Mold/BAIEGEtmVoCD4k8lv_M6hC0aPkEylx7H7i9K34R1vBGV_h7xc-f10lZvgmolarlD2CX7YLmxo_60x1nIjeLYvPQxUifP4-eoOFmAeviyaM-H2drbYeQ3vSxH3sMHdPLYwLIwSBVqCeHzN1cqNh9G8sEDz-ell1Obpe25xswYuHyf0_4R3jV1ciHWL_tnwUYr.jpg,18,22,0.933146059513092,False
+data/real_test/Tomato___Early_blight_Target_spot/early-blight-of-tomato-10-original.jpg,16,12,0.9258289337158203,False
+data/real_test/Tomato___Bacterial_spot/1.jpg,15,10,0.9190158247947693,False
+data/real_test/Apple___Apple_scab/apple_scab.jpg,0,17,0.916072428226471,False
+data/real_test/Grape___Black_rot/black_rot-grape_leaf.jpeg.jpg,8,1,0.9103516340255737,False
+data/real_test/Apple___Apple_scab/-iYRLBbdWMd_fRANMpLqw599X-uXsUiJn0xXhYz1Tax41IibQ5JLUaCH3VijzeZkaxOzzVZk7mx8iD3PvssihS64U9O31cb4ZniAhCgjMOwHyKasXkD1A6qH_uChsxshMM6Qcb3dpiQN2ku11pwT5lfMI1oY5rMT5BnfH659sK-aPZIuweV4B2dyu0YURMHC.jpg,0,1,0.9032109975814819,False
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/corn-several-Holcus%20spot%20lesions-f4.jpg,6,4,0.9001449942588806,False
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/leaves-curling-on-tomato-plant-characteristic-symptoms-tomato-plants-leaves-curling-down-on-tomato-plant.jpg,21,22,0.893130362033844,False
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/8e60bae9f613f360403943f108a03083.jpg,21,22,0.890505313873291,False
+data/real_test/Tomato___Early_blight_Target_spot/2.jpg,16,19,0.8809289336204529,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/GLS-pic-1-1-225x300.jpg,4,6,0.8801526427268982,False
+data/real_test/Tomato___Septoria_leaf_spot/b6ca3f80-cc10-4d4f-be0d-771deb9a4969.jpeg.jpg,19,15,0.8734264969825745,False
+data/real_test/Potato___healthy/IMG_9473.JPG,14,23,0.8683866262435913,False
+data/real_test/Tomato___Bacterial_spot/bacterialSpeck03510339f27656b-1scmgh1.jpg,15,19,0.8682637810707092,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/Gray%20leaf%20spot-Adam%20Sisson%20%2856%29%20copy-400x267.jpg,4,6,0.8563666343688965,False
+data/real_test/Tomato___Septoria_leaf_spot/SeptoriaTomato-B.jpg,19,15,0.8502559065818787,False
+data/real_test/Grape___Black_rot/Black_Rot_of_Grapes1168.jpg,8,10,0.8323063850402832,False
+data/real_test/Apple___Cedar_apple_rust/cedar-apple-rust_fig-1.jpg,2,3,0.8249711990356445,False
+data/real_test/Potato___Early_blight/14.jpg,12,13,0.8172817230224609,False
+data/real_test/Tomato___Septoria_leaf_spot/3.jpg,19,8,0.8094291687011719,False
+data/real_test/Potato___Late_blight/lateblightlesions_1.jpg,13,19,0.7922865748405457,False
+data/real_test/Apple___Black_rot/3-Rust-induced-leaf-scorch-1emjjbl.jpg,1,9,0.7620747685432434,False
+data/real_test/Tomato___Septoria_leaf_spot/septoria-leaf-spot-tomatoes1x2400-17g2jzo.jpg,19,15,0.7599279284477234,False
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/1.jpg,21,14,0.710472047328949,False
+data/real_test/Grape___Black_rot/br-ocw-dm.jpg,8,1,0.7064912915229797,False
+data/real_test/Tomato___Leaf_Mold/23600077_1572609202782510_2145699867_o.jpg,18,23,0.7054136991500854,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/IMG_6802%2B%25282%2529.JPG.jpg,4,6,0.6839438676834106,False
+data/real_test/Tomato___Tomato_mosaic_virus/tomato-mosaic-virus-disease-on-260nw-559799638.jpg,22,14,0.6639050841331482,False
+data/real_test/Apple___Cedar_apple_rust/W-VV95g8hR8zjoz2oYK12M6FC9fkSl96TI9jj9AVDJeKs1VRQem5uI_U07P36P-4raO1j_o7lLMqBoAmJq9NSTVt6ahfq0hM1lb43R1O_eSErxB59soI5UjI-7q_LXG15ETrebK6x1CbDw-gV20rwdM2l5NNw_rbdG8pMFaYFSckgwUMXD7ogCC3x7Ziklyr.jpg,2,8,0.6556611657142639,False
+data/real_test/Tomato___Leaf_Mold/Blm27_mirror.jpg,18,17,0.6448073983192444,False
+data/real_test/Tomato___Late_blight/late_blight_tomato_leaf.jpg,17,13,0.6407867074012756,False
+data/real_test/Tomato___Leaf_Mold/Blm26_change_180.jpg,18,17,0.6364665627479553,False
+data/real_test/Apple___healthy/autumn-red-apple-leaves.jpg,3,16,0.6320677399635315,False
+data/real_test/Tomato___Tomato_mosaic_virus/TMV-tomate-DB-039.jpg,22,21,0.6135351061820984,False
+data/real_test/Tomato___Tomato_mosaic_virus/1.jpg,22,18,0.6105095148086548,False
+data/real_test/Apple___healthy/grow-an-apple-tree-from-seed-in-singapore-img5.jpg,3,1,0.6053725481033325,False
+data/real_test/Tomato___Late_blight/F%294.jpg,17,13,0.5935655832290649,False
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/38.jpg,20,17,0.5856441855430603,False
+data/real_test/Apple___Black_rot/apple-tree-leaf-curl-apple-tree-leaf-curl-aphids-apple-tree-leaves-curling-too-much-water.jpg,1,0,0.5799025297164917,False
+data/real_test/Potato___Early_blight/9.jpg,12,15,0.5749133825302124,False
+data/real_test/Tomato___Tomato_mosaic_virus/2.jpg,22,19,0.5732284784317017,False
+data/real_test/Tomato___healthy/17371378-tomato-leaf.jpg,23,22,0.5729640126228333,False
+data/real_test/Tomato___Spider_mites Two-spotted_spider_mite/40.jpg,20,19,0.5667979121208191,False
+data/real_test/Corn_(maize)___Common_rust_/commonrust2-1024x768.jpg,5,7,0.5657011270523071,False
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/20250404_174506_enhanced.jpg,4,6,0.5606697201728821,False
+data/real_test/Tomato___Bacterial_spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG.jpg,15,19,0.5584258437156677,False
+data/real_test/Tomato___Early_blight_Target_spot/IMG_0341_JPG.rf.895b3410f7e9846b784bd2a73b9ba03b.jpg,16,0,0.5543197393417358,False
+data/real_test/Tomato___healthy/20130609_151253_zpsc7d93f62.jpg,23,13,0.5446181893348694,False
+data/real_test/Tomato___Early_blight_Target_spot/IMG_1302.jpeg,16,19,0.5322864055633545,False
+data/real_test/Grape___Black_rot/8-21-Anthracnose-shotholing-ANNEMIEK.jpg,8,1,0.5033738017082214,False
+data/real_test/Potato___Early_blight/Potato-earlyblight2.jpg,12,13,0.5003371238708496,False
+data/real_test/Tomato___Bacterial_spot/Septoria-Tomato.jpg,15,10,0.49409422278404236,False
+data/real_test/Tomato___Leaf_Mold/leaf_mold_nightshade2x500.jpg,18,0,0.46549293398857117,False
+data/real_test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/4.jpg,21,3,0.4616149067878723,False
+data/real_test/Tomato___Late_blight/Tomato-Alternaria-Early-Blight.jpg,17,13,0.4555497467517853,False
+data/real_test/Potato___Early_blight/16.png,12,17,0.4259297847747803,False
+data/real_test/Tomato___healthy/20160428_080421.jpg,23,3,0.4016609489917755,False
+data/real_test/Tomato___Bacterial_spot/4.jpg,15,19,0.39731135964393616,False
+data/real_test/Tomato___Late_blight/Lb26_change_180.jpg,17,5,0.3707555830478668,False

@@ -1,5 +1,5 @@
 {
-  "threshold": 0.9,
+  "threshold": 0.7,
   "target_accuracy": 0.9,
   "image_size": 224,
   "resize": 256

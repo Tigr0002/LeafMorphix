@@ -1,2 +1,2 @@
 seed,arch,real_share,aug,epochs,train_acc,orig_f1,comp_f1,real_acc,real_f1,overall_acc,overall_f1,minutes
-42,mobilenet_v3_large,0.2,strong,8,0.9881,0.9826,0.9697,0.7907,0.7428,0.9617,0.9551,23.5
+42,mobilenet_v3_large,0.2,strong,8,0.9888,0.9792,0.9663,0.8594,0.834,0.9637,0.9593,24.3

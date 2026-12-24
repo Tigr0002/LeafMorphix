@@ -52,7 +52,6 @@ models/11_final_train/real/final.pt
 Or do it from the terminal (run from the project root):
 
 ```powershell
-# Windows PowerShell
 # Windows PowerShell (curl.exe ships with Windows 10/11; keep the ".exe")
 New-Item -ItemType Directory -Force models/11_final_train/real
 curl.exe -L https://github.com/Tigr0002/LeafMorphix/releases/download/v1.0/final.pt -o models/11_final_train/real/final.pt
@@ -106,7 +105,7 @@ optimistic. Each setup was trained once (one seed).
 | Baseline: PlantVillage only, basic augmentation | 0.157 | 0.983 |
 | PlantVillage only, strong augmentation | 0.280 | 0.969 |
 | With real photos, basic augmentation | 0.731 | 0.979 |
-| **Final: with real photos, strong augmentation** | **0.754** | 0.961 |
+| **Final: with real photos, strong augmentation** | **0.807** | 0.961 |
 
 Full tables and plots are in `reports/10_experiments/real/`.
 

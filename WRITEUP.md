@@ -21,4 +21,4 @@ If starting again, I would collect real-world images from multiple datasets from
 | Baseline: PlantVillage only, basic augmentation | 0.157 | 0.983 |
 | PlantVillage only, strong augmentation | 0.280 | 0.969 |
 | With real photos, basic augmentation | 0.731 | 0.979 |
-| **Final: with real photos, strong augmentation** | **0.754** | 0.961 |
+| **Final: with real photos, strong augmentation** | **0.807** | 0.961 |

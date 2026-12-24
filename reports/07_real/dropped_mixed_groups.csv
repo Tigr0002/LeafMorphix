@@ -1,0 +1,11 @@
+path,label,class_idx,crop,group
+data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/gls99-anamosa.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,4,Corn,real_763
+data/real_test/Corn_(maize)___Northern_Leaf_Blight/gls99-anamosa-400x334.jpg,Corn_(maize)___Northern_Leaf_Blight,6,Corn,real_763
+data/real_test/Potato___Late_blight/Blght.jpg,Potato___Late_blight,13,Potato,real_1779
+data/real_test/Potato___Late_blight/Jessore-potato-late-blight-8-2h2fdkl.jpg,Potato___Late_blight,13,Potato,real_1787
+data/real_test/Tomato___Early_blight_Target_spot/early-blight-pp-labeled_orig.jpg,Tomato___Target_Spot,21,Tomato,real_1712
+data/real_test/Tomato___Early_blight_Target_spot/IMG_2254.JPG.jpg,Tomato___Target_Spot,21,Tomato,real_1729
+data/real_test/Tomato___Late_blight/3606630.jpg,Tomato___Late_blight,17,Tomato,real_1712
+data/real_test/Tomato___Late_blight/IMG_2254.JPG.jpg,Tomato___Late_blight,17,Tomato,real_1729
+data/real_test/Tomato___Late_blight/LBleaf2INIA_0.jpg,Tomato___Late_blight,17,Tomato,real_1779
+data/real_test/Tomato___Late_blight/symptoms_of_late_blight_0.jpg,Tomato___Late_blight,17,Tomato,real_1787
