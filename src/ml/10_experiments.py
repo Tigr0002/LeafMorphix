@@ -87,7 +87,7 @@ def load_manifest():
     The test split is not loaded here: it is used only in 11_final_eval."""
 
     if not MANIFEST.exists():
-        raise SystemExit(f"No {MANIFEST}. Run 06b_prepare_real.py first.")
+        raise SystemExit(f"No {MANIFEST}. Run 07_prepare_real.py first.")
 
     df = pd.read_csv(MANIFEST)
     df["bg_replaced"] = df["bg_replaced"].astype(bool)

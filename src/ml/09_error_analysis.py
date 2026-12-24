@@ -57,7 +57,7 @@ def load_predictions():
     """Loads val predictions of the baseline and the class list."""
 
     if not PREDICTIONS.exists():
-        raise SystemExit(f"No {PREDICTIONS}. Run 07_baseline.py first.")
+        raise SystemExit(f"No {PREDICTIONS}. Run 08_baseline.py first.")
 
     df = pd.read_csv(PREDICTIONS)
     needed = {"path", "true", "pred", "confidence", "correct"}
