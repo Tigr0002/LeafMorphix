@@ -1,4 +1,0 @@
-path,label,class_idx,crop
-data/real_test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/3.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,4,Corn
-data/real_test/Grape___Leaf_blight_(Isariopsis_Leaf_Spot)/5.jpg,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),10,Grape
-data/real_test/Tomato___Late_blight/TomatoLateBlightTop.jpg,Tomato___Late_blight,17,Tomato

@@ -10,6 +10,7 @@ __pycache__/
 # virtual environments
 .venv/
 venv/
+.vscode/
 
 # misc
 .ipynb_checkpoints/
