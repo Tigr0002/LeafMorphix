@@ -25,7 +25,6 @@ SHARE = False
 # 3. RECOMMENDATIONS (general advice, no product names or doses)
 # ============================================================
 
-# (crop, word found in the class name) -> list of actions
 ADVICE = {
     ("apple", "scab"): ["Rake and destroy fallen leaves.", "Prune the crown so leaves dry faster.", "Ask a specialist about a spring fungicide schedule."],
     ("apple", "black rot"): ["Remove mummified fruit and dead wood.", "Cut out cankers and disinfect tools.", "Protect the bark from injuries."],
@@ -36,7 +35,7 @@ ADVICE = {
     ("grape", "black rot"): ["Remove mummified berries and infected shoots.", "Open the canopy for airflow.", "Ask about protective sprays from early growth."],
     ("grape", "esca"): ["Mark affected vines and remove dead wood.", "Prune in dry weather and protect large cuts.", "Consult a specialist: there is no simple cure."],
     ("grape", "leaf blight"): ["Collect and destroy fallen leaves.", "Improve airflow in the canopy.", "Avoid wetting the leaves."],
-    ("potato", "early blight"): ["Remove badly affected leaves.", "Keep plants well fed and watered at the soil.", "Rotate crops for 2–3 years."],
+    ("potato", "early blight"): ["Remove badly affected leaves.", "Keep plants well fed and watered at the soil.", "Rotate crops for 2-3 years."],
     ("potato", "late blight"): ["Act quickly: this disease spreads fast.", "Destroy infected plants; do not compost them.", "Contact an agronomist about urgent protection."],
     ("tomato", "bacterial"): ["Remove infected leaves.", "Do not handle wet plants.", "Use healthy seed and disinfect tools."],
     ("tomato", "target"): ["The model cannot tell these two diseases apart.", "Remove affected lower leaves and water at the soil.", "Mulch, rotate crops and confirm with a specialist."],
@@ -149,7 +148,7 @@ CSS = """
 """
 
 STYLE = {"css": CSS, "theme": gr.themes.Soft(primary_hue="green")}
-NEW_GRADIO = int(gr.__version__.split(".")[0]) >= 6   # Gradio 6 takes css and theme in launch()
+NEW_GRADIO = int(gr.__version__.split(".")[0]) >= 6
 
 def build_app():
     """Builds the Gradio page."""
